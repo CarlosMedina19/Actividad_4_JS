@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-image: url(img/miyamoto.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#contenedor{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.205);
+    padding: 10%;
+    max-width: 100%;
+    border-radius: 20px;
+    gap: 50px;
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+#titulo{
+    text-transform: uppercase;
+    color: white;
+    font-size: 40px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: min(420px, 90vw);
+    align-items: stretch;
+}
+
+#texto{
+    background-color: rgba(0, 0, 0, 0.205);
+    border-radius: 5px;
+    border: none;
+    padding: 7px;
+    color: white;
+    width: 100%;
+    font-size: 20px;
+}
+
+#texto::placeholder{
+    color: white;
+
+}
+
+#texto:focus{
+    border: none;
+    color: white;
+    outline: none;
+}
+
+#btn{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#tareas{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    overflow-y: auto;
+    max-height: 200px;
+    width: 100%;
+    padding-right: 5px;
+}
+
+#tareas  div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#tareas  div, p{
+    margin: 0;
+    flex: 1;
+}
+
+#tareas div,button{
+    margin-left: 5px;
+}
